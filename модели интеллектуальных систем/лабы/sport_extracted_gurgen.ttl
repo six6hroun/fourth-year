@@ -1,0 +1,14 @@
+@prefix : <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:sport:extracted> a owl:Ontology .
+
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A2%D1%80%D0%B5%D0%BD%D0%B5%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2> a owl:NamedIndividual, :Тренер ; rdfs:label "Петров" ; :тренирует <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D1%81%D0%BC%D0%B5%D0%BD_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2> .
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D1%81%D0%BC%D0%B5%D0%BD_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2> a owl:NamedIndividual, :Спортсмен ; rdfs:label "Иванов" .
+
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D1%81%D0%BC%D0%B5%D0%BD_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2> a owl:NamedIndividual, :Спортсмен ; rdfs:label "Иванов" ; :тренируетсяУ <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A2%D1%80%D0%B5%D0%BD%D0%B5%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2> .
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A2%D1%80%D0%B5%D0%BD%D0%B5%D1%80_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2> a owl:NamedIndividual, :Тренер ; rdfs:label "Петров" .
+
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%A1%D0%BF%D0%BE%D1%80%D1%82_%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB> a owl:NamedIndividual, :Спорт ; rdfs:label "Футбол" ; :использует <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%98%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D1%8C_%D0%9C%D1%8F%D1%87> .
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/%D0%98%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D1%8C_%D0%9C%D1%8F%D1%87> a owl:NamedIndividual, :Инвентарь ; rdfs:label "Мяч" .

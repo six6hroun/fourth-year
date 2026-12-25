@@ -1,0 +1,29 @@
+PREFIX : <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# 1. Тренеры спорта
+SELECT ?trainer WHERE { :Спорт_Общий :имеетТренера ?trainer . }
+
+# 2. Участники спорта
+SELECT ?athlete WHERE { :Спорт_Общий :имеетУчастника ?athlete . }
+
+# 3. Используемый инвентарь
+SELECT ?equipment WHERE { :Спорт_Общий :использует ?equipment . }
+
+# 4. Правила и мероприятия
+SELECT ?rule ?event WHERE {
+  :Спорт_Общий :регулируется ?rule ; :реализуетсяЧерез ?event .
+}
+
+# 5. Спортсмены и тренеры, работающие с ними
+SELECT ?athlete ?trainer WHERE {
+  ?trainer :тренирует ?athlete .
+  ?athlete rdf:type :Спортсмен .
+}
+
+# 6. Участники и их необязательное имя
+SELECT ?athlete ?name WHERE {
+  :Спорт_Общий :имеетУчастника ?athlete .
+  OPTIONAL { ?athlete :имя ?name . }
+}
+ORDER BY ?athlete

@@ -1,0 +1,518 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/"
+     xml:base="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-16="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетВид -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетВид">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Индивидуальные_виды"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командные_виды"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Экстремальные_виды"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетИнвентарь -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетИнвентарь">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Оборудование"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_обувь"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_одежда"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетМероприятие -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетМероприятие">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Соревнования"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренировки"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионаты"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетПравило -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетПравило">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Регламент"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Судейство"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетЦель -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетЦель">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Укрепление_здоровья"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Физическое_развитие"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетВид -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетВид">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетЗначение -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетЗначение">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетТренера -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетТренера">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетУчастника -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетУчастника">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетЦель -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетЦель">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#использует -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#использует">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#можетБытьСпортсменом -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#можетБытьСпортсменом">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Детский_спортсмен"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Любитель"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Профессионал"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#можетБытьТренером -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#можетБытьТренером">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командный_тренер"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Личный_тренер"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#реализуетсяЧерез -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#реализуетсяЧерез">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#регулируется -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#регулируется">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#способствует -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#способствует">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Популяризация_ЗОЖ"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_личности"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Социальная_интеграция"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имя -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имя">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Детский_спортсмен -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Детский_спортсмен">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Индивидуальные_виды -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Индивидуальные_виды">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командные_виды -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командные_виды">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командный_тренер -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командный_тренер">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Личный_тренер -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Личный_тренер">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Любитель -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Любитель">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Оборудование -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Оборудование">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Популяризация_ЗОЖ -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Популяризация_ЗОЖ">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Профессионал -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Профессионал">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_личности -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_личности">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Регламент -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Регламент">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Соревнования -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Соревнования">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Социальная_интеграция -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Социальная_интеграция">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_обувь -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_обувь">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_одежда -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_одежда">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Судейство -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Судейство">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренировки -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренировки">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Укрепление_здоровья -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Укрепление_здоровья">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Физическое_развитие -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Физическое_развитие">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта"/>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионаты -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионаты">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Экстремальные_виды -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Экстремальные_виды">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Иванов_Иван -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Иванов_Иван">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Профессионал"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Мяч_Футбольный -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Мяч_Футбольный">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Оборудование"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Петров_Петр -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Петров_Петр">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила_ФИФА -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила_ФИФА">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Регламент"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_Личности_Спорт -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_Личности_Спорт">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_личности"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт_Общий -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт_Общий">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт"/>
+        <untitled-ontology-16:имеетЗначение rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_Личности_Спорт"/>
+        <untitled-ontology-16:имеетТренера rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Петров_Петр"/>
+        <untitled-ontology-16:имеетУчастника rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Иванов_Иван"/>
+        <untitled-ontology-16:использует rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Мяч_Футбольный"/>
+        <untitled-ontology-16:реализуетсяЧерез rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионат_Мира_2024"/>
+        <untitled-ontology-16:регулируется rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила_ФИФА"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Футбол -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Футбол">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командные_виды"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионат_Мира_2024 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионат_Мира_2024">
+        <rdf:type rdf:resource="http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионаты"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

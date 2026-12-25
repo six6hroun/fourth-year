@@ -1,0 +1,356 @@
+@prefix : <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16/> .
+
+<http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16> rdf:type owl:Ontology ; owl:versionIRI <urn:sport:lab:7> .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетВид
+:включаетВид rdf:type owl:ObjectProperty ;
+             rdfs:domain :ВидыСпорта ;
+             rdfs:range [ a owl:Class ; owl:unionOf ( :Индивидуальные_виды :Командные_виды :Экстремальные_виды ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетИнвентарь
+:включаетИнвентарь rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Инвентарь ;
+                   rdfs:range [ a owl:Class ; owl:unionOf ( :Оборудование :Спортивная_обувь :Спортивная_одежда ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетМероприятие
+:включаетМероприятие rdf:type owl:ObjectProperty ;
+                     rdfs:domain :СпортивныеМероприятия ;
+                     rdfs:range [ a owl:Class ; owl:unionOf ( :Соревнования :Тренировки :Чемпионаты ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетПравило
+:включаетПравило rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Правила ;
+                 rdfs:range [ a owl:Class ; owl:unionOf ( :Регламент :Судейство ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#включаетЦель
+:включаетЦель rdf:type owl:ObjectProperty ;
+              rdfs:domain :ЦелиСпорта ;
+              rdfs:range [ a owl:Class ; owl:unionOf ( :Укрепление_здоровья :Физическое_развитие ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетВид
+:имеетВид rdf:type owl:ObjectProperty ;
+          rdfs:domain :Спорт ;
+          rdfs:range :ВидыСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетЗначение
+:имеетЗначение rdf:type owl:ObjectProperty ;
+               rdfs:domain :Спорт ;
+               rdfs:range :ЗначениеСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетТренера
+:имеетТренера rdf:type owl:ObjectProperty ;
+              rdfs:domain :Спорт ;
+              rdfs:range :Тренер .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетУчастника
+:имеетУчастника rdf:type owl:ObjectProperty ;
+                rdfs:domain :Спорт ;
+                rdfs:range :Спортсмен .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имеетЦель
+:имеетЦель rdf:type owl:ObjectProperty ;
+           rdfs:domain :Спорт ;
+           rdfs:range :ЦелиСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#использует
+:использует rdf:type owl:ObjectProperty ;
+            rdfs:domain :Спорт ;
+            rdfs:range :Инвентарь .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#можетБытьСпортсменом
+:можетБытьСпортсменом rdf:type owl:ObjectProperty ;
+                      rdfs:domain :Спортсмен ;
+                      rdfs:range [ a owl:Class ; owl:unionOf ( :Детский_спортсмен :Любитель :Профессионал ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#можетБытьТренером
+:можетБытьТренером rdf:type owl:ObjectProperty ;
+                   rdfs:domain :Тренер ;
+                   rdfs:range [ a owl:Class ; owl:unionOf ( :Командный_тренер :Личный_тренер ) ] .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#реализуетсяЧерез
+:реализуетсяЧерез rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Спорт ;
+                  rdfs:range :СпортивныеМероприятия .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#регулируется
+:регулируется rdf:type owl:ObjectProperty ;
+              rdfs:domain :Спорт ;
+              rdfs:range :Правила .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#способствует
+:способствует rdf:type owl:ObjectProperty ;
+              rdfs:domain :ЗначениеСпорта ;
+              rdfs:range [ a owl:Class ; owl:unionOf ( :Популяризация_ЗОЖ :Развитие_личности :Социальная_интеграция ) ] .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#имя
+:имя rdf:type owl:DatatypeProperty ;
+     rdfs:range xsd:string .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ВидыСпорта
+:ВидыСпорта rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Детский_спортсмен
+:Детский_спортсмен rdf:type owl:Class ;
+                   rdfs:subClassOf :Спортсмен .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЗначениеСпорта
+:ЗначениеСпорта rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Инвентарь
+:Инвентарь rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Индивидуальные_виды
+:Индивидуальные_виды rdf:type owl:Class ;
+                     rdfs:subClassOf :ВидыСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командные_виды
+:Командные_виды rdf:type owl:Class ;
+                rdfs:subClassOf :ВидыСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Командный_тренер
+:Командный_тренер rdf:type owl:Class ;
+                  rdfs:subClassOf :Тренер .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Личный_тренер
+:Личный_тренер rdf:type owl:Class ;
+               rdfs:subClassOf :Тренер .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Любитель
+:Любитель rdf:type owl:Class ;
+          rdfs:subClassOf :Спортсмен .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Оборудование
+:Оборудование rdf:type owl:Class ;
+              rdfs:subClassOf :Инвентарь .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Популяризация_ЗОЖ
+:Популяризация_ЗОЖ rdf:type owl:Class ;
+                   rdfs:subClassOf :ЗначениеСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила
+:Правила rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Профессионал
+:Профессионал rdf:type owl:Class ;
+              rdfs:subClassOf :Спортсмен .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_личности
+:Развитие_личности rdf:type owl:Class ;
+                   rdfs:subClassOf :ЗначениеСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Регламент
+:Регламент rdf:type owl:Class ;
+           rdfs:subClassOf :Правила .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Соревнования
+:Соревнования rdf:type owl:Class ;
+              rdfs:subClassOf :СпортивныеМероприятия .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Социальная_интеграция
+:Социальная_интеграция rdf:type owl:Class ;
+                       rdfs:subClassOf :ЗначениеСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт
+:Спорт rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_обувь
+:Спортивная_обувь rdf:type owl:Class ;
+                  rdfs:subClassOf :Инвентарь .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортивная_одежда
+:Спортивная_одежда rdf:type owl:Class ;
+                   rdfs:subClassOf :Инвентарь .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#СпортивныеМероприятия
+:СпортивныеМероприятия rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спортсмен
+:Спортсмен rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Судейство
+:Судейство rdf:type owl:Class ;
+           rdfs:subClassOf :Правила .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренер
+:Тренер rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Тренировки
+:Тренировки rdf:type owl:Class ;
+            rdfs:subClassOf :СпортивныеМероприятия .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Укрепление_здоровья
+:Укрепление_здоровья rdf:type owl:Class ;
+                     rdfs:subClassOf :ЦелиСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Физическое_развитие
+:Физическое_развитие rdf:type owl:Class ;
+                     rdfs:subClassOf :ЦелиСпорта .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#ЦелиСпорта
+:ЦелиСпорта rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионаты
+:Чемпионаты rdf:type owl:Class ;
+            rdfs:subClassOf :СпортивныеМероприятия .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Экстремальные_виды
+:Экстремальные_виды rdf:type owl:Class ;
+                    rdfs:subClassOf :ВидыСпорта .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Иванов_Иван
+:Иванов_Иван rdf:type owl:NamedIndividual ,
+                      :Профессионал ,
+                      :Спортсмен .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Мяч_Футбольный
+:Мяч_Футбольный rdf:type owl:NamedIndividual ,
+                         :Оборудование .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Петров_Петр
+:Петров_Петр rdf:type owl:NamedIndividual ,
+                      :Тренер .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Правила_ФИФА
+:Правила_ФИФА rdf:type owl:NamedIndividual ,
+                       :Регламент .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Развитие_Личности_Спорт
+:Развитие_Личности_Спорт rdf:type owl:NamedIndividual ,
+                                  :Развитие_личности .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Спорт_Общий
+:Спорт_Общий rdf:type owl:NamedIndividual ,
+                      :Спорт ;
+             :имеетЗначение :Развитие_Личности_Спорт ;
+             :имеетТренера :Петров_Петр ;
+             :имеетУчастника :Иванов_Иван ;
+             :использует :Мяч_Футбольный ;
+             :реализуетсяЧерез :Чемпионат_Мира_2024 ;
+             :регулируется :Правила_ФИФА .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Футбол
+:Футбол rdf:type owl:NamedIndividual ,
+                 :Командные_виды .
+
+
+###  http://www.semanticweb.org/anna/ontologies/2026/9/untitled-ontology-16#Чемпионат_Мира_2024
+:Чемпионат_Мира_2024 rdf:type owl:NamedIndividual ,
+                              :Чемпионаты .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
+
+# Лабораторная 4: дополнительные конструкции OWL 2.
+:ТренирующийсяСпортсмен a owl:Class ;
+    rdfs:label "Тренирующийся спортсмен"@ru ;
+    rdfs:comment "Спортсмен, для которого указан хотя бы один тренер."@ru ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf (
+        :Спортсмен [ a owl:Restriction ; owl:onProperty :тренируетсяУ ; owl:someValuesFrom :Тренер ] ) ] .
+
+:тренируетсяУ a owl:ObjectProperty ; rdfs:domain :Спортсмен ; rdfs:range :Тренер ; owl:inverseOf :тренирует .
+:тренирует a owl:ObjectProperty ; rdfs:domain :Тренер ; rdfs:range :Спортсмен .
+:Петров_Петр :тренирует :Иванов_Иван .
+
+# SWRL: тренер тренирует спортсмена → спортсмен тренируется у тренера.
+@prefix swrl: <http://www.w3.org/2003/11/swrl#> .
+:s a swrl:Variable .
+:t a swrl:Variable .
+[] a swrl:Imp ;
+   rdfs:label "Тренер и спортсмен"@ru ;
+   swrl:body ( [ a swrl:ClassAtom ; swrl:classPredicate :Тренер ; swrl:argument1 :t ]
+               [ a swrl:IndividualPropertyAtom ; swrl:propertyPredicate :тренирует ; swrl:argument1 :t ; swrl:argument2 :s ]
+               [ a swrl:ClassAtom ; swrl:classPredicate :Спортсмен ; swrl:argument1 :s ] ) ;
+   swrl:head ( [ a swrl:IndividualPropertyAtom ; swrl:propertyPredicate :тренируетсяУ ; swrl:argument1 :s ; swrl:argument2 :t ] ) .
+
+
+:КомандныйИлиИндивидуальныйВид a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:unionOf ( :Командные_виды :Индивидуальные_виды ) ] .
+
+:СпортСРегламентом a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf (
+        :Спорт [ a owl:Restriction ; owl:onProperty :регулируется ; owl:someValuesFrom :Регламент ] ) ] .
+
+:СпортСФутбольнымМячом a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf (
+        :Спорт [ a owl:Restriction ; owl:onProperty :использует ; owl:hasValue :Мяч_Футбольный ] ) ] .
+
+:СпортСМероприятиями a owl:Class ;
+    owl:equivalentClass [ a owl:Class ; owl:intersectionOf (
+        :Спорт
+        [ a owl:Restriction ; owl:onProperty :реализуетсяЧерез ; owl:someValuesFrom :СпортивныеМероприятия ]
+        [ a owl:Restriction ; owl:onProperty :реализуетсяЧерез ; owl:allValuesFrom :СпортивныеМероприятия ] ) ] .
